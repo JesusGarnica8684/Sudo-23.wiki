@@ -1,6 +1,10 @@
 ### Objetivo: Comprobar funcionamientos de las herramientas del curso.
 
 ## Código de prueba: 
+```python
+if __name__ == "__main__" :
+  print("Hola mundo")
+```
 ![Screenshot_20241106_112841](https://github.com/user-attachments/assets/bc9218d7-adf3-485c-b087-be3288e536c3)
 
 ## Prueba en consola:
