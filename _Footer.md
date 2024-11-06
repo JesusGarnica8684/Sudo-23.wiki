@@ -1,0 +1,1 @@
+El dispositivo tiene OS Debian 12, con enviorement KDE plasma.
